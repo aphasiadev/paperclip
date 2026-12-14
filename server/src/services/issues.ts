@@ -12253,7 +12253,7 @@ export function issueService(db: Db) {
             projectRow?.executionWorkspacePolicy,
           );
           const defaultProjectWorkspaceId = await resolveProjectDefaultWorkspaceId(tx, {
-            companyId, projectId, policy,
+            companyId, projectId,
           });
           const defaultExecutionWorkspaceSettings =
             defaultIssueExecutionWorkspaceSettingsForProject(
